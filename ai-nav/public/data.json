@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "items": [
     {
       "id": "gpt-4o",
@@ -2276,6 +2276,26 @@
       "pricing": "输入 $1 / 输出 $3.2",
       "context": "200K",
       "license": "mit",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-ukisai-swift-1-5-qwen3-8-27b-gsq-rco-gguf",
+      "name": "Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+      "vendor": "ukisai",
+      "region": "global",
+      "category": "model",
+      "released": "2026-09-24",
+      "description": "开源模型 · 1.6M 下载 · 536 喜欢",
+      "url": "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "other",
       "api": false,
       "modal": "文本",
       "auto": true
