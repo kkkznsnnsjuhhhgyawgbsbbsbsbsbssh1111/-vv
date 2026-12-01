@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "gpt-4o",
@@ -2295,6 +2295,26 @@
       ],
       "pricing": "输入 $0.06 / 输出 $2.3",
       "context": "262K",
+      "license": "other",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-kindlingai-glm-5-3-exlr8-k2-k3-k4",
+      "name": "glm-5.3-exlr8-k2-k3-k4",
+      "vendor": "kindlingai",
+      "region": "global",
+      "category": "model",
+      "released": "2026-11-25",
+      "description": "开源模型 · 1.7M 下载 · 31 喜欢",
+      "url": "https://huggingface.co/kindlingai/glm-5.3-exlr8-k2-k3-k4",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
       "license": "other",
       "api": false,
       "modal": "文本",
