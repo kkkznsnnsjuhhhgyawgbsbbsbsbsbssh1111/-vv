@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-10",
   "items": [
     {
       "id": "gpt-4o",
@@ -2315,6 +2315,46 @@
       ],
       "pricing": "输入 $1.27754 / 输出 $5.11016",
       "context": "1M",
+      "license": "other",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-0bserverx-qwen3-8-27b-heretic-abliterated-uncensored-gguf",
+      "name": "Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "vendor": "0bserverx",
+      "region": "global",
+      "category": "model",
+      "released": "2026-09-20",
+      "description": "开源模型 · 1.6M 下载 · 994 喜欢",
+      "url": "https://huggingface.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-turintech-nemotron-3-5-bolt-e4b-artemis-gguf",
+      "name": "Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "vendor": "turintech",
+      "region": "global",
+      "category": "model",
+      "released": "2026-11-16",
+      "description": "开源模型 · 1.6M 下载 · 13 喜欢",
+      "url": "https://huggingface.co/turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
       "license": "other",
       "api": false,
       "modal": "文本",
