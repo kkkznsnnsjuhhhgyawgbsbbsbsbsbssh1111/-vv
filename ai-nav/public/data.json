@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "items": [
     {
       "id": "gpt-4o",
@@ -2356,6 +2356,26 @@
       "pricing": "输入 $0.029 / 输出 $0.03",
       "context": "131K",
       "license": "other",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-strata-engine-qwen4-35b-a3b-strata",
+      "name": "Qwen4-35B-A3B-Strata",
+      "vendor": "strata-engine",
+      "region": "global",
+      "category": "model",
+      "released": "2026-12-10",
+      "description": "开源模型 · 1.6M 下载 · 933 喜欢",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "apache-2.0",
       "api": false,
       "modal": "文本",
       "auto": true
