@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "gpt-4o",
@@ -2369,6 +2369,26 @@
       "released": "2026-12-10",
       "description": "开源模型 · 1.6M 下载 · 933 喜欢",
       "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "输入 $0.06 / 输出 $0.36",
+      "context": "1M",
+      "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-prism-ml-ternary-bonsai-2-5-27b-gguf",
+      "name": "Ternary-Bonsai-2.5-27B-GGUF",
+      "vendor": "prism-ml",
+      "region": "global",
+      "category": "model",
+      "released": "2026-11-24",
+      "description": "开源模型 · 1.6M 下载 · 1702 喜欢",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
       "tags": [
         "开源",
         "text-generation"
