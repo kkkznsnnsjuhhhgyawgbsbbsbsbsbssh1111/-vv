@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "id": "gpt-4o",
@@ -2389,6 +2389,26 @@
       "released": "2026-11-24",
       "description": "开源模型 · 1.6M 下载 · 1702 喜欢",
       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "输入 $2.2 / 输出 $11",
+      "context": "1M",
+      "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-osaurusai-diplodocus-preview-gguf",
+      "name": "Diplodocus-preview-GGUF",
+      "vendor": "OsaurusAI",
+      "region": "global",
+      "category": "model",
+      "released": "2026-10-15",
+      "description": "开源模型 · 1.6M 下载 · 3 喜欢",
+      "url": "https://huggingface.co/OsaurusAI/Diplodocus-preview-GGUF",
       "tags": [
         "开源",
         "text-generation"
