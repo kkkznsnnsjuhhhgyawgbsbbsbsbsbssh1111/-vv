@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "id": "gpt-4o",
@@ -2416,6 +2416,26 @@
       "pricing": "—",
       "context": "—",
       "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-atomicchat-lfm2-5-24b-a2b-uncensored-gguf",
+      "name": "LFM2.5-24B-A2B-Uncensored-GGUF",
+      "vendor": "AtomicChat",
+      "region": "global",
+      "category": "model",
+      "released": "2026-10-28",
+      "description": "开源模型 · 1.7M 下载 · 99 喜欢",
+      "url": "https://huggingface.co/AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "other",
       "api": false,
       "modal": "文本",
       "auto": true
