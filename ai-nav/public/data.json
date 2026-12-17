@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "id": "gpt-4o",
@@ -2433,8 +2433,8 @@
         "开源",
         "text-generation"
       ],
-      "pricing": "—",
-      "context": "—",
+      "pricing": "免费",
+      "context": "197K",
       "license": "other",
       "api": false,
       "modal": "文本",
