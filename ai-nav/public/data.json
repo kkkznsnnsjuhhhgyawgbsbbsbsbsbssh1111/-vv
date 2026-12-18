@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "id": "gpt-4o",
@@ -566,10 +566,10 @@
         "Agent"
       ],
       "pricing": "免费 / 按量",
-      "context": "—",
+      "context": "1.048576M",
       "license": "闭源",
       "api": false,
-      "modal": "—"
+      "modal": "文本+图像+音频+视频+PDF"
     },
     {
       "id": "dify",
@@ -2436,6 +2436,26 @@
       "pricing": "免费",
       "context": "197K",
       "license": "other",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-os-software-qwen4-35b-a3b-uncensored-heretic-v3-gguf",
+      "name": "Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "vendor": "OS-Software",
+      "region": "global",
+      "category": "model",
+      "released": "2026-12-11",
+      "description": "开源模型 · 1.9M 下载 · 440 喜欢",
+      "url": "https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "apache-2.0",
       "api": false,
       "modal": "文本",
       "auto": true
