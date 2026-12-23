@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-23",
   "items": [
     {
       "id": "gpt-4o",
@@ -2455,6 +2455,26 @@
       ],
       "pricing": "免费",
       "context": "1.048576M",
+      "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-joshuaswarren-selfforge-35b",
+      "name": "SelfForge-35B",
+      "vendor": "joshuaswarren",
+      "region": "global",
+      "category": "model",
+      "released": "2026-12-20",
+      "description": "开源模型 · 1.6M 下载 · 65 喜欢",
+      "url": "https://huggingface.co/joshuaswarren/SelfForge-35B",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
       "license": "apache-2.0",
       "api": false,
       "modal": "文本",
