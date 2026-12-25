@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "items": [
     {
       "id": "gpt-4o",
@@ -2469,6 +2469,26 @@
       "released": "2026-12-20",
       "description": "开源模型 · 1.6M 下载 · 65 喜欢",
       "url": "https://huggingface.co/joshuaswarren/SelfForge-35B",
+      "tags": [
+        "开源",
+        "text-generation"
+      ],
+      "pricing": "—",
+      "context": "—",
+      "license": "apache-2.0",
+      "api": false,
+      "modal": "文本",
+      "auto": true
+    },
+    {
+      "id": "hf-qwen-qwen3-4b-gguf",
+      "name": "Qwen3-4B-GGUF",
+      "vendor": "Qwen",
+      "region": "china",
+      "category": "model",
+      "released": "2025-05-21",
+      "description": "开源模型 · 1.6M 下载 · 256 喜欢",
+      "url": "https://huggingface.co/Qwen/Qwen3-4B-GGUF",
       "tags": [
         "开源",
         "text-generation"
